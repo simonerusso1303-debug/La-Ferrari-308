@@ -82,8 +82,9 @@
         body {
           background: white;
         }
-        section {
-          break-inside: avoid-page;
+        * {
+          -webkit-print-color-adjust: exact;
+          print-color-adjust: exact;
         }
         .reveal {
           animation: none;
@@ -176,7 +177,7 @@
             <p class="font-display mt-4 text-xl italic text-modena">«Gli oggetti raccontano le società.»</p>
 
             <div class="no-print mt-10 grid max-w-md grid-cols-2 gap-3">
-              <label class="block text-xs uppercase tracking-widest text-white/50">
+              <label class="block text-xs uppercase tracking-widest text-white/65">
                 Nome e cognome
                 <input
                   id="student-name"
@@ -186,7 +187,7 @@
                   class="mt-1 w-full border-b border-white/30 bg-transparent py-1 text-base normal-case tracking-normal text-white placeholder:text-white/30 focus:border-modena focus:outline-none"
                 />
               </label>
-              <label class="block text-xs uppercase tracking-widest text-white/50">
+              <label class="block text-xs uppercase tracking-widest text-white/65">
                 Classe
                 <input
                   id="student-class"
@@ -210,7 +211,7 @@
                 class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl"
               />
             </div>
-            <p class="mt-5 text-right text-xs italic text-white/40">Foto: Lander Degrve / Pexels</p>
+            <p class="mt-5 text-right text-xs italic text-white/60">Foto: Lander Degrve / Pexels</p>
           </div>
         </div>
 
@@ -218,19 +219,19 @@
           <div class="mx-auto grid max-w-6xl grid-cols-2 gap-px px-4 text-center md:grid-cols-4">
             <div class="py-6">
               <p class="font-display text-3xl font-bold text-modena">1975</p>
-              <p class="text-xs uppercase tracking-widest text-white/50">Salone di Parigi</p>
+              <p class="text-xs uppercase tracking-widest text-white/65">Salone di Parigi</p>
             </div>
             <div class="py-6">
               <p class="font-display text-3xl font-bold text-modena">V8 · 2,9 L</p>
-              <p class="text-xs uppercase tracking-widest text-white/50">motore centrale</p>
+              <p class="text-xs uppercase tracking-widest text-white/65">motore centrale</p>
             </div>
             <div class="py-6">
               <p class="font-display text-3xl font-bold text-modena">255 CV</p>
-              <p class="text-xs uppercase tracking-widest text-white/50">prima serie</p>
+              <p class="text-xs uppercase tracking-widest text-white/65">prima serie</p>
             </div>
             <div class="py-6">
               <p class="font-display text-3xl font-bold text-modena">+12.000</p>
-              <p class="text-xs uppercase tracking-widest text-white/50">esemplari</p>
+              <p class="text-xs uppercase tracking-widest text-white/65">esemplari</p>
             </div>
           </div>
         </div>
@@ -248,7 +249,7 @@
           </div>
           <div class="mt-6 h-px w-full bg-gradient-to-r from-rosso via-black/20 to-transparent"></div>
           <p class="mt-6 max-w-3xl text-lg leading-relaxed text-black/70">
-            La 308 è la berlinetta a due posti con motore V8 centrale che nel 1975 prende il posto della Dino 246 GT. Il nome indica la cilindrata e i cilindri: 3,0 litri e 8 cilindri.
+            La 308 è la berlinetta a due posti con motore V8 centrale che nel 1975 prende il posto della Dino 246 GT. Il nome indica cilindrata e cilindri: circa 3,0 litri (2.927 cc) e 8 cilindri.
           </p>
         </header>
 
@@ -263,7 +264,7 @@
                 class="aspect-[16/9] h-full w-full object-cover"
               />
             </div>
-            <figcaption class="mt-2 text-xs italic text-black/55">Ferrari 308 GTB. Foto: Wikimedia Commons</figcaption>
+            <figcaption class="mt-2 text-xs italic text-black/65">Ferrari 308 GTB. Foto: Wikimedia Commons</figcaption>
           </figure>
           <div class="rounded-2xl border border-black/10 bg-white p-6 shadow-sm lg:col-span-2">
             <h3 class="font-display text-xl font-semibold">Scheda d'identità</h3>
@@ -327,7 +328,7 @@
             <h4 class="font-display mt-1 text-xl font-semibold">208 GTB / GTS</h4>
             <span class="mt-2 inline-block rounded-full bg-modena/30 px-2.5 py-0.5 text-xs font-semibold">Solo per l'Italia</span>
             <p class="mt-3 text-[15px] leading-relaxed text-black/70">
-              Versione con motore V8 di 2 litri, pensata per il mercato italiano, dove le auto sopra i 2000 cc erano tassate con un'IVA molto più alta. Circa 300 esemplari tra berlinetta e targa. Dal 1981 segue la 208 Turbo, la prima Ferrari stradale con turbocompressore.
+              Versione con motore V8 di 2 litri, pensata per il mercato italiano, dove le auto sopra i 2000 cc erano tassate con un'IVA molto più alta. Circa 300 esemplari aspirati da 155 CV (160 GTS e 140 GTB, 1980–81). Dal 1981 segue la 208 Turbo da 220 CV, la prima Ferrari stradale con turbocompressore, prodotta fino al 1985.
             </p>
           </div>
           <div class="relative overflow-hidden rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
@@ -339,7 +340,7 @@
               Presentata al Salone di Parigi del 1982. Le nuove testate a quattro valvole per cilindro riportano la potenza a 240 CV e recuperano le prestazioni perse con l'iniezione. È l'ultima evoluzione prima della 328 (1985).
             </p>
           </div>
-          <div class="grid grid-cols-2 gap-3">
+          <div class="grid grid-cols-2 gap-3 md:col-span-2 lg:col-span-1">
             <figure>
               <div class="overflow-hidden rounded-xl bg-black/5 shadow-lg shadow-black/10">
                 <img
@@ -350,7 +351,7 @@
                   class="aspect-[3/4] h-full w-full object-cover"
                 />
               </div>
-              <figcaption class="mt-2 text-xs italic text-black/55">Foto: Sacha Moreau / Pexels</figcaption>
+              <figcaption class="mt-2 text-xs italic text-black/65">Foto: Sacha Moreau / Pexels</figcaption>
             </figure>
             <figure>
               <div class="overflow-hidden rounded-xl bg-black/5 shadow-lg shadow-black/10">
@@ -362,7 +363,7 @@
                   class="aspect-[3/4] h-full w-full object-cover"
                 />
               </div>
-              <figcaption class="mt-2 text-xs italic text-black/55">Foto: Mathias Reding / Pexels</figcaption>
+              <figcaption class="mt-2 text-xs italic text-black/65">Foto: Mathias Reding / Pexels</figcaption>
             </figure>
           </div>
         </div>
@@ -372,7 +373,7 @@
           <div class="flex flex-wrap items-baseline justify-between gap-2">
             <h3 class="font-display text-xl font-semibold">Quante ne sono state costruite</h3>
             <p class="text-sm text-black/60">
-              Totale GTB/GTS: <strong class="text-rosso">12.143</strong> esemplari, a cui si aggiungono circa 300 piccole 208
+              Totale GTB/GTS: circa <strong class="text-rosso">12.100</strong> esemplari (12.143 sommando i dati per versione), esclusa la serie 208
             </p>
           </div>
           <ul class="mt-6 space-y-3">
@@ -451,12 +452,9 @@
                     LF
                   </div>
                   <h3 class="font-display mt-5 text-3xl font-semibold">Leonardo Fioravanti</h3>
-                  <p class="text-sm text-white/60">Milano, 31 gennaio 1938</p>
+                  <p class="text-sm text-white/60">Milano, 1938</p>
                   <p class="mt-5 text-[15px] leading-relaxed text-white/80">
-                    Fin da bambino disegna senza sosta auto, barche e aeroplani. Studia ingegneria meccanica al Politecnico di Milano, specializzandosi in aerodinamica e carrozzeria, e a 26 anni viene assunto da Pininfarina. Per questo cerca sempre un equilibrio tra bellezza e scienza: le sue forme nascono dallo studio dell'aria oltre che dalla matita.
-                  </p>
-                  <p class="mt-4 text-xs italic text-white/40">
-                    (Il ritratto non è incluso: si può inserire una foto dell'autore, ad esempio da una sua intervista.)
+                    Studia ingegneria meccanica al Politecnico di Milano, specializzandosi in aerodinamica e carrozzeria, e a 26 anni viene assunto da Pininfarina. Per questo cerca sempre un equilibrio tra bellezza e scienza: le sue forme nascono dallo studio dell'aria oltre che dalla matita.
                   </p>
                 </div>
               </div>
@@ -481,7 +479,7 @@
                 <li class="relative mb-6 pl-6">
                   <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
                   <p class="font-display text-lg font-semibold text-rosso">1938</p>
-                  <p class="text-[15px] leading-relaxed text-black/75">Nasce a Milano, il 31 gennaio.</p>
+                  <p class="text-[15px] leading-relaxed text-black/75">Nasce a Milano.</p>
                 </li>
                 <li class="relative mb-6 pl-6">
                   <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
@@ -500,18 +498,13 @@
                 </li>
                 <li class="relative mb-6 pl-6">
                   <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
-                  <p class="font-display text-lg font-semibold text-rosso">1972</p>
-                  <p class="text-[15px] leading-relaxed text-black/75">Diventa direttore di Pininfarina Studi e Ricerche. Qui nasce il progetto della 308 GTB.</p>
-                </li>
-                <li class="relative mb-6 pl-6">
-                  <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
-                  <p class="font-display text-lg font-semibold text-rosso">1987</p>
-                  <p class="text-[15px] leading-relaxed text-black/75">Lascia Pininfarina e fonda la Fioravanti Srl, a Moncalieri (Torino). Lavora poi per Ferrari e Fiat.</p>
+                  <p class="font-display text-lg font-semibold text-rosso">Anni Settanta</p>
+                  <p class="text-[15px] leading-relaxed text-black/75">In Pininfarina nasce il progetto della 308 GTB, che porta in produzione nel 1975.</p>
                 </li>
                 <li class="relative pl-6">
                   <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
-                  <p class="font-display text-lg font-semibold text-rosso">2017</p>
-                  <p class="text-[15px] leading-relaxed text-black/75">Riceve il Lifetime Achievement Award dell'International Historic Motor Awards (rivista Octane).</p>
+                  <p class="font-display text-lg font-semibold text-rosso">1987</p>
+                  <p class="text-[15px] leading-relaxed text-black/75">Lascia Pininfarina e fonda a Torino la Fioravanti Srl, studio di architettura e design (ville, marine e club house). Collabora poi anche con Fiat e Alfa Romeo.</p>
                 </li>
               </ol>
             </div>
@@ -531,12 +524,12 @@
                 <p class="text-xs font-semibold uppercase tracking-widest text-rosso">Un altro progetto significativo</p>
                 <h3 class="font-display mt-1 text-3xl font-semibold">Ferrari 365 GTB/4 «Daytona» (1968)</h3>
                 <p class="mt-4 leading-relaxed text-black/75">
-                  Fioravanti la disegna senza che Ferrari l'abbia chiesta. Passeggiando in fabbrica, vede i telai già pronti con i motori V12 e immagina una nuova carrozzeria. Costruisce un modello in scala 1:1 e lo mostra a Enzo Ferrari. Il Commendatore gli chiede di allungare di sei centimetri il muso e la coda, poi dà il via libera.
+                  Fioravanti la disegna di sua iniziativa, senza che Ferrari l'abbia chiesta: l'azienda era già soddisfatta della 275 GTB del 1965. Enzo Ferrari ordina subito un modello a grandezza naturale, una decisione rara, e il progetto va avanti.
                 </p>
                 <p class="mt-3 leading-relaxed text-black/75">
                   La Daytona è una grande GT a motore anteriore: linea tesa, muso affilato, lunga e bassa, con la fiancata scolpita da un'unica tensione. Diventa una delle Ferrari più amate di sempre e il suo nome ricorda la tripletta Ferrari alla 24 Ore di Daytona del 1967. È un'auto molto diversa dalla 308: più grande, più potente e dalla linea tesa, mentre la 308 è compatta e morbida. Mostra l'ampiezza dello stile di Fioravanti.
                 </p>
-                <p class="mt-4 text-xs italic text-black/45">Foto: Wikimedia Commons</p>
+                <p class="mt-4 text-xs italic text-black/60">Foto: Wikimedia Commons</p>
               </div>
             </div>
           </div>
@@ -561,21 +554,21 @@
 
         <div class="grid gap-6 md:grid-cols-3">
           <div class="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
-            <p class="text-3xl">💡</p>
+            <div class="h-1 w-10 rounded-full bg-rosso"></div>
             <h3 class="font-display mt-2 text-xl font-semibold">L'idea di partenza</h3>
             <p class="mt-2 text-[15px] leading-relaxed text-black/70">
               Fioravanti parte dalla linea della sua Dino 246 e dalle forme della Daytona e della Boxer, e le traduce in una berlinetta più corta e più piccola. Il passo si accorcia a 2340 mm rispetto alla GT4. Superfici tonde e sensuali, con i parafanghi posteriori larghi e le caratteristiche prese d'aria sulla fiancata, invece di spigoli e tagli netti. In questo modo la 308 appare piccola, ma robusta.
             </p>
           </div>
           <div class="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
-            <p class="text-3xl">👥</p>
+            <div class="h-1 w-10 rounded-full bg-rosso"></div>
             <h3 class="font-display mt-2 text-xl font-semibold">Per quali clienti</h3>
             <p class="mt-2 text-[15px] leading-relaxed text-black/70">
-              Per chi sogna una Ferrari ma cerca un'auto più accessibile e facile da guidare ogni giorno: professionisti e imprenditori benestanti, appassionati di velocità e, soprattutto, il grande mercato americano. È la «Ferrari d'ingresso» della gamma: più piccola, meno costosa e più semplice delle 12 cilindri, ma con lo stesso nome e le stesse emozioni. Anche per questo diventa il modello più venduto fino a quel momento.
+              Per chi sogna una Ferrari ma cerca un'auto più accessibile e facile da guidare ogni giorno: professionisti e imprenditori benestanti, appassionati di velocità e, soprattutto, il grande mercato americano. È la «Ferrari d'ingresso» della gamma: più piccola, meno costosa e più semplice delle 12 cilindri, ma con lo stesso nome e le stesse emozioni. Anche per questo ottiene un grande successo commerciale.
             </p>
           </div>
           <div class="rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
-            <p class="text-3xl">🛠️</p>
+            <div class="h-1 w-10 rounded-full bg-rosso"></div>
             <h3 class="font-display mt-2 text-xl font-semibold">Materiali e costruzione</h3>
             <p class="mt-2 text-[15px] leading-relaxed text-black/70">
               Telaio tubolare in acciaio, carrozzeria prima in vetroresina (leggera, ma costosa e delicata da lavorare) e poi in lamiera d'acciaio per produrre di più. Il cofano anteriore è in alluminio. Gli interni in pelle con cambio a leva e griglia a vista, secondo la tradizione Ferrari.
@@ -594,7 +587,7 @@
                 class="aspect-[4/5] h-full w-full object-cover"
               />
             </div>
-            <figcaption class="mt-2 text-xs italic text-black/55">Foto: Griffin Wooldridge / Pexels</figcaption>
+            <figcaption class="mt-2 text-xs italic text-black/65">Foto: Griffin Wooldridge / Pexels</figcaption>
           </figure>
           <div class="lg:col-span-3">
             <h3 class="font-display text-2xl font-semibold">La tecnica in cifre</h3>
@@ -609,7 +602,7 @@
               </div>
               <div class="grid grid-cols-3 gap-4 px-5 py-3 text-[15px]">
                 <dt class="font-semibold text-rosso">Potenza</dt>
-                <dd class="col-span-2 text-black/75">255 CV a 7700 giri (versione europea a carburatori)</dd>
+                <dd class="col-span-2 text-black/75">255 CV (versione europea a carburatori); regime massimo 7700 giri</dd>
               </div>
               <div class="grid grid-cols-3 gap-4 px-5 py-3 text-[15px]">
                 <dt class="font-semibold text-rosso">Cambio</dt>
@@ -629,11 +622,11 @@
               </div>
               <div class="grid grid-cols-3 gap-4 px-5 py-3 text-[15px]">
                 <dt class="font-semibold text-rosso">Peso</dt>
-                <dd class="col-span-2 text-black/75">Circa 1050 kg (vetroresina), 1200 kg e oltre (acciaio)</dd>
+                <dd class="col-span-2 text-black/75">Circa 1090 kg (vetroresina), 1200 kg e oltre (acciaio)</dd>
               </div>
               <div class="grid grid-cols-3 gap-4 px-5 py-3 text-[15px]">
                 <dt class="font-semibold text-rosso">Velocità massima</dt>
-                <dd class="col-span-2 text-black/75">Circa 250 km/h</dd>
+                <dd class="col-span-2 text-black/75">Circa 252 km/h</dd>
               </div>
             </dl>
             <p class="mt-4 text-sm leading-relaxed text-black/60">
@@ -650,7 +643,7 @@
             <div class="flex items-end gap-4">
               <span class="font-display text-7xl font-extrabold leading-none text-rosso md:text-8xl">4</span>
               <div class="pb-2">
-                <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/50">Produttore</p>
+                <p class="text-xs font-semibold uppercase tracking-[0.25em] text-white/65">Produttore</p>
                 <h2 class="font-display text-3xl font-semibold md:text-5xl">Ferrari, Maranello</h2>
               </div>
             </div>
@@ -666,22 +659,22 @@
                 referrerpolicy="no-referrer"
                 class="mx-auto h-96 w-full max-w-sm rounded-2xl object-cover object-top shadow-xl"
               />
-              <p class="mx-auto mt-2 max-w-sm text-xs italic text-white/40">Enzo Ferrari a Monza, 1967. Wikimedia Commons</p>
+              <p class="mx-auto mt-2 max-w-sm text-xs italic text-white/60">Enzo Ferrari a Monza, 1967. Wikimedia Commons</p>
               <p class="mt-6 leading-relaxed text-white/75">
                 Ferrari è nata dalle corse. Enzo Ferrari, pilota e imprenditore di Modena, ha sempre considerato le auto di strada come il mezzo per finanziare la Scuderia. Le vittorie in pista e quelle di mercato si sostengono a vicenda.
               </p>
               <div class="mt-6 grid grid-cols-3 gap-3 text-center">
                 <div class="rounded-xl border border-white/10 bg-white/5 p-3">
                   <p class="font-display text-xl font-bold text-modena">10 anni</p>
-                  <p class="text-[11px] uppercase tracking-wider text-white/50">di produzione</p>
+                  <p class="text-xs uppercase tracking-wider text-white/65">di produzione</p>
                 </div>
                 <div class="rounded-xl border border-white/10 bg-white/5 p-3">
                   <p class="font-display text-xl font-bold text-modena">+12.000</p>
-                  <p class="text-[11px] uppercase tracking-wider text-white/50">esemplari</p>
+                  <p class="text-xs uppercase tracking-wider text-white/65">esemplari</p>
                 </div>
                 <div class="rounded-xl border border-white/10 bg-white/5 p-3">
                   <p class="font-display text-xl font-bold text-modena">Maranello</p>
-                  <p class="text-[11px] uppercase tracking-wider text-white/50">stabilimento</p>
+                  <p class="text-xs uppercase tracking-wider text-white/65">stabilimento</p>
                 </div>
               </div>
             </div>
@@ -717,13 +710,13 @@
                 <li class="relative pl-6">
                   <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-inchiostro"></span>
                   <p class="font-display text-lg font-semibold text-modena">1985</p>
-                  <p class="text-[15px] leading-relaxed text-white/75">La 308 è sostituita dalla 328. Resta il modello Ferrari più prodotto fino a quel momento.</p>
+                  <p class="text-[15px] leading-relaxed text-white/75">La 308 è sostituita dalla 328. Chiude una produzione di oltre 12.000 esemplari.</p>
                 </li>
               </ol>
               <div class="mt-8 rounded-2xl border border-white/10 bg-white/5 p-6">
                 <h4 class="font-display text-lg font-semibold">La 308 in fabbrica</h4>
                 <p class="mt-2 text-[15px] leading-relaxed text-white/75">
-                  La 308 GTB/GTS è prodotta dal 1975 al 1985. Le carrozzerie, disegnate da Pininfarina, vengono costruite dalla Carrozzeria Scaglietti di Modena e poi montate a Maranello insieme a meccanica e interni. Con oltre 12.000 esemplari tra GTB, GTS e 208, è fino a quel momento il modello Ferrari più prodotto. Un numero che mostra come l'azienda artigianale sia diventata un marchio globale, mantenendo comunque volumi esclusivi.
+                  La 308 GTB/GTS è prodotta dal 1975 al 1985. Le carrozzerie, disegnate da Pininfarina, vengono costruite dalla Carrozzeria Scaglietti di Modena e poi montate a Maranello insieme a meccanica e interni. Con oltre 12.000 esemplari tra GTB, GTS e 208, è uno dei modelli Ferrari più prodotti di quegli anni. Un numero che mostra come l'azienda artigianale sia diventata un marchio globale, mantenendo comunque volumi esclusivi.
                 </p>
               </div>
             </div>
@@ -764,7 +757,7 @@
               <li class="relative mb-6 pl-6">
                 <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
                 <p class="font-display text-lg font-semibold text-rosso">1978</p>
-                <p class="text-[15px] leading-relaxed text-black/75">Il rapimento e l'uccisione di Aldo Moro segnano il culmine degli «anni di piombo».</p>
+                <p class="text-[15px] leading-relaxed text-black/75">Aldo Moro viene rapito dalle Brigate Rosse il 16 marzo e ucciso il 9 maggio: è il culmine degli «anni di piombo».</p>
               </li>
               <li class="relative mb-6 pl-6">
                 <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
@@ -779,7 +772,7 @@
               <li class="relative pl-6">
                 <span class="absolute -left-[9px] top-1.5 h-4 w-4 rounded-full border-2 border-rosso bg-carta"></span>
                 <p class="font-display text-lg font-semibold text-rosso">1983–87</p>
-                <p class="text-[15px] leading-relaxed text-black/75">Con il governo Craxi si afferma l'immagine della «Milano da bere». Sono gli anni del boom dei consumi e della moda.</p>
+                <p class="text-[15px] leading-relaxed text-black/75">Con il governo Craxi si afferma l'immagine della «Milano da bere», nata da uno slogan pubblicitario del 1985. Sono gli anni del boom dei consumi e della moda.</p>
               </li>
             </ol>
             <div class="mt-8 rounded-2xl bg-rosso/5 p-5 ring-1 ring-rosso/20">
@@ -798,7 +791,7 @@
             <h3 class="font-display mb-5 text-xl font-semibold">Arte, letteratura e cultura</h3>
             <div class="grid gap-4 sm:grid-cols-2">
               <div class="rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
-                <p class="text-2xl">📚</p>
+                <div class="h-1 w-10 rounded-full bg-rosso"></div>
                 <h4 class="font-display mt-1 text-lg font-semibold">Letteratura</h4>
                 <ul class="mt-2 space-y-2 text-sm leading-relaxed text-black/70">
                   <li>Italo Calvino, «Se una notte d'inverno un viaggiatore» (1979)</li>
@@ -807,7 +800,7 @@
                 </ul>
               </div>
               <div class="rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
-                <p class="text-2xl">🎨</p>
+                <div class="h-1 w-10 rounded-full bg-rosso"></div>
                 <h4 class="font-display mt-1 text-lg font-semibold">Arte</h4>
                 <ul class="mt-2 space-y-2 text-sm leading-relaxed text-black/70">
                   <li>La Transavanguardia (Chia, Clemente, Cucchi, De Maria, Paladino), teorizzata da Achille Bonito Oliva dal 1979</li>
@@ -815,16 +808,16 @@
                 </ul>
               </div>
               <div class="rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
-                <p class="text-2xl">🏛️</p>
+                <div class="h-1 w-10 rounded-full bg-rosso"></div>
                 <h4 class="font-display mt-1 text-lg font-semibold">Architettura e design</h4>
                 <ul class="mt-2 space-y-2 text-sm leading-relaxed text-black/70">
-                  <li>Aldo Rossi, Teatro del Mondo (1979)</li>
+                  <li>Aldo Rossi, Teatro del Mondo (costruito nel 1979, alla Biennale 1980)</li>
                   <li>Biennale di Venezia 1980: «La presenza del passato», il Postmoderno</li>
-                  <li>Il gruppo Memphis di Ettore Sottsass (1981)</li>
+                  <li>Il gruppo Memphis di Ettore Sottsass (fondato nel 1980, prima mostra nel 1981)</li>
                 </ul>
               </div>
               <div class="rounded-2xl border border-black/10 bg-white p-5 shadow-sm">
-                <p class="text-2xl">🎬</p>
+                <div class="h-1 w-10 rounded-full bg-rosso"></div>
                 <h4 class="font-display mt-1 text-lg font-semibold">Cinema e TV</h4>
                 <ul class="mt-2 space-y-2 text-sm leading-relaxed text-black/70">
                   <li>Fantozzi (1975), Ecce Bombo (1978), Un sacco bello (1980)</li>
@@ -902,7 +895,7 @@
                       class="aspect-[4/3] h-full w-full object-cover"
                     />
                   </div>
-                  <figcaption class="mt-2 text-xs italic text-black/55">Ferrari 308 GTB</figcaption>
+                  <figcaption class="mt-2 text-xs italic text-black/65">Ferrari 308 GTB</figcaption>
                 </figure>
                 <figure>
                   <div class="overflow-hidden rounded-xl bg-black/5 shadow-lg shadow-black/10">
@@ -914,7 +907,7 @@
                       class="aspect-[4/3] h-full w-full object-cover"
                     />
                   </div>
-                  <figcaption class="mt-2 text-xs italic text-black/55">Lancia Stratos Stradale</figcaption>
+                  <figcaption class="mt-2 text-xs italic text-black/65">Lancia Stratos Stradale</figcaption>
                 </figure>
               </div>
               <ul class="mt-5 space-y-2 text-[15px] leading-relaxed text-black/75">
@@ -948,7 +941,7 @@
           </div>
           <div class="mt-6 h-px w-full bg-gradient-to-r from-rosso via-black/20 to-transparent"></div>
           <p class="mt-6 max-w-3xl text-lg leading-relaxed text-black/70">
-            Dati e informazioni sono stati confrontati su più fonti. Dove i dati divergono (ad esempio sul numero delle 308 in vetroresina) sono indicati entrambi.
+            Dati e informazioni sono stati confrontati su più fonti. Dove i dati divergono (ad esempio sul numero delle 308 in vetroresina o sulla potenza) sono indicati entrambi. Ferrari.com parla di «oltre 6.000 unità» in dieci anni senza specificare le versioni, mentre i registri, sommando tutte le versioni, arrivano a circa 12.100.
           </p>
         </header>
 
@@ -957,9 +950,9 @@
             <span class="font-display text-2xl font-bold text-rosso">1</span>
             <div class="min-w-0">
               <p class="font-semibold leading-snug">Ferrari 308 GTB/GTS – Wikipedia</p>
-              <p class="mt-0.5 text-sm text-black/60">Versioni, date di presentazione, esemplari prodotti.</p>
+              <p class="mt-0.5 text-sm text-black/60">Versioni, date di presentazione, esemplari prodotti e presenza in Magnum, P.I. (1980–88).</p>
               <a href="https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -968,7 +961,7 @@
               <p class="font-semibold leading-snug">308 GTB Register – Production numbers</p>
               <p class="mt-0.5 text-sm text-black/60">Dati di produzione per versione e numero degli esemplari in vetroresina.</p>
               <a href="https://308gtb.de/production-numbers/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://308gtb.de/production-numbers/</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -977,7 +970,7 @@
               <p class="font-semibold leading-snug">Silodrome – Ferrari's only fiberglass production car</p>
               <p class="mt-0.5 text-sm text-black/60">Storia della 308 GTB Vetroresina e dei materiali.</p>
               <a href="https://silodrome.com/ferrari-308-gtb-vetroresina-sports-car/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://silodrome.com/ferrari-308-gtb-vetroresina-sports-car/</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -986,7 +979,7 @@
               <p class="font-semibold leading-snug">Fully Sorted – Ferrari 308 GTB/GTS: history, specs</p>
               <p class="mt-0.5 text-sm text-black/60">Confronto fra le fonti sui numeri di produzione.</p>
               <a href="https://fullysorted.com/research/models/ferrari/308-gtb-gts" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://fullysorted.com/research/models/ferrari/308-gtb-gts</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -995,7 +988,7 @@
               <p class="font-semibold leading-snug">Petrolicious – Love Modern Ferraris' Styling? Thank This Man</p>
               <p class="mt-0.5 text-sm text-black/60">Biografia di Leonardo Fioravanti e storia della Daytona.</p>
               <a href="https://petrolicious.com/blogs/articles/love-modern-ferraris-styling-thank-this-man" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://petrolicious.com/blogs/articles/love-modern-ferraris-styling-thank-this-man</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -1004,7 +997,7 @@
               <p class="font-semibold leading-snug">Gentlemen Drivers Magazine – Interview of Leonardo Fioravanti</p>
               <p class="mt-0.5 text-sm text-black/60">Intervista al progettista: formazione e carriera.</p>
               <a href="https://gentlemendriversmag.com/interview-of-leonardo-fioravanti-english-version/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://gentlemendriversmag.com/interview-of-leonardo-fioravanti-english-version/</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -1013,7 +1006,7 @@
               <p class="font-semibold leading-snug">Autoweek – Fioravanti: Unwavering Passion, 40 Years and Counting</p>
               <p class="mt-0.5 text-sm text-black/60">Le Ferrari disegnate da Fioravanti e la fondazione di Fioravanti Srl.</p>
               <a href="https://www.autoweek.com/news/a2090301/fioravanti-unwavering-passion-40-years-and-counting/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.autoweek.com/news/a2090301/fioravanti-unwavering-passion-40-years-and-counting/</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
@@ -1022,16 +1015,313 @@
               <p class="font-semibold leading-snug">Ferrarista Club – Ferrari 308 and 328 buying guide</p>
               <p class="mt-0.5 text-sm text-black/60">Versioni, carrozzeria e dati tecnici.</p>
               <a href="https://www.ferrarista.club/ferrari-blog/purchase-and-resale/ferrari-308-and-328-buying-guide-the-various-versions-13-r5/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrarista.club/ferrari-blog/purchase-and-resale/ferrari-308-and-328-buying-guide-the-various-versions-13-r5/</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
             <span class="font-display text-2xl font-bold text-rosso">9</span>
             <div class="min-w-0">
-              <p class="font-semibold leading-snug">Ferrari.com – sezione Heritage / Storia</p>
-              <p class="mt-0.5 text-sm text-black/60">Storia dell'azienda e di Enzo Ferrari.</p>
-              <a href="https://www.ferrari.com" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrari.com</a>
-              <p class="mt-1.5 text-xs text-black/45">Ultima consultazione: 18/12/2026</p>
+              <p class="font-semibold leading-snug">Ferrari.com – Storia: «La prima volta» (1975)</p>
+              <p class="mt-0.5 text-sm text-black/60">La 308 del 1975 e la sua diffusione, anche grazie a Magnum, P.I.</p>
+              <a href="https://www.ferrari.com/it-IT/history/momenti/1975/la-prima-volta" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrari.com/it-IT/history/momenti/1975/la-prima-volta</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">10</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Treccani – La transavanguardia</p>
+              <p class="mt-0.5 text-sm text-black/60">Transavanguardia, Bonito Oliva e gli artisti del gruppo (1979).</p>
+              <a href="https://www.treccani.it/enciclopedia/la-transavanguardia_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.treccani.it/enciclopedia/la-transavanguardia_(Storia-della-civilt%C3%A0-europea-a-cura-di-Umberto-Eco)/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">11</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Treccani – Ricordare l'Italia delle stragi</p>
+              <p class="mt-0.5 text-sm text-black/60">Strage alla stazione di Bologna, 2 agosto 1980, e contesto degli anni di piombo.</p>
+              <a href="https://www.treccani.it/enciclopedia/ricordare-l-italia-delle-stragi_(L'Italia-e-le-sue-Regioni)/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.treccani.it/enciclopedia/ricordare-l-italia-delle-stragi_(L'Italia-e-le-sue-Regioni)/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">12</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Storica National Geographic – Eugenio Montale, Nobel per le semplici cose</p>
+              <p class="mt-0.5 text-sm text-black/60">Montale e il premio Nobel per la letteratura (23 ottobre 1975).</p>
+              <a href="https://www.storicang.it/a/eugenio-montale-nobel-per-le-semplici-cose_15402" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.storicang.it/a/eugenio-montale-nobel-per-le-semplici-cose_15402</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">13</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Pier Paolo Pasolini</p>
+              <p class="mt-0.5 text-sm text-black/60">Biografia e morte di Pasolini (Ostia, 2 novembre 1975).</p>
+              <a href="https://it.wikipedia.org/wiki/Pier_Paolo_Pasolini" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Pier_Paolo_Pasolini</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">14</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Fantozzi (film)</p>
+              <p class="mt-0.5 text-sm text-black/60">Il film di Luciano Salce, uscito il 27 marzo 1975.</p>
+              <a href="https://it.wikipedia.org/wiki/Fantozzi_%28film%29" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Fantozzi_%28film%29</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">15</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Cinematografo – Ecce Bombo</p>
+              <p class="mt-0.5 text-sm text-black/60">Il film di Nanni Moretti, girato nel 1977 e uscito l'8 marzo 1978.</p>
+              <a href="https://www.cinematografo.it/film/ecce-bombo-g7imboiw" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.cinematografo.it/film/ecce-bombo-g7imboiw</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">16</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Un sacco bello</p>
+              <p class="mt-0.5 text-sm text-black/60">Il film d'esordio di Carlo Verdone, uscito il 19 gennaio 1980.</p>
+              <a href="https://it.wikipedia.org/wiki/Un_sacco_bello" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Un_sacco_bello</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">17</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – C'era una volta in America</p>
+              <p class="mt-0.5 text-sm text-black/60">Il film di Sergio Leone, uscito in Italia il 28 settembre 1984.</p>
+              <a href="https://it.wikipedia.org/wiki/C%27era_una_volta_in_America" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/C%27era_una_volta_in_America</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">18</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Caso Moro</p>
+              <p class="mt-0.5 text-sm text-black/60">Sequestro di Aldo Moro da parte delle Brigate Rosse (16 marzo – 9 maggio 1978).</p>
+              <a href="https://it.wikipedia.org/wiki/Caso_Moro" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Caso_Moro</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">19</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Finale del campionato mondiale di calcio 1982</p>
+              <p class="mt-0.5 text-sm text-black/60">Italia–Germania Ovest 3-1, Madrid, 11 luglio 1982, con Bearzot commissario tecnico.</p>
+              <a href="https://it.wikipedia.org/wiki/Finale_del_campionato_mondiale_di_calcio_1982" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Finale_del_campionato_mondiale_di_calcio_1982</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">20</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Centro Internazionale di Studi Primo Levi – La chiave a stella</p>
+              <p class="mt-0.5 text-sm text-black/60">Il libro esce da Einaudi nell'autunno 1978.</p>
+              <a href="https://www.primolevi.it/it/chiave-stella" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.primolevi.it/it/chiave-stella</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">21</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Libreria antiquaria Bourlot – Il nome della rosa</p>
+              <p class="mt-0.5 text-sm text-black/60">Prima edizione Bompiani, settembre 1980.</p>
+              <a href="https://www.bourlot.it/it/eco-umberto-n.-0026928.-il-nome-della-rosa.-milano-bompiani-settembre-1980..php" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.bourlot.it/it/eco-umberto-n.-0026928.-il-nome-della-rosa.-milano-bompiani-settembre-1980..php</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">22</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Protezione Civile – Il terremoto dell'Irpinia</p>
+              <p class="mt-0.5 text-sm text-black/60">Terremoto del 23 novembre 1980, magnitudo 6.9, 2.734 vittime.</p>
+              <a href="https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-dellirpinia/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://servizio-nazionale.protezionecivile.gov.it/it/pagina-base/il-terremoto-dellirpinia/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">23</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Teatro del Mondo</p>
+              <p class="mt-0.5 text-sm text-black/60">Installazione di Aldo Rossi per la Biennale di Venezia del 1980.</p>
+              <a href="https://it.wikipedia.org/wiki/Teatro_del_Mondo" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Teatro_del_Mondo</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">24</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Triennale Milano – Il collettivo Memphis</p>
+              <p class="mt-0.5 text-sm text-black/60">Fondato nel 1980 da Sottsass; prima mostra nel 1981.</p>
+              <a href="https://triennale.org/magazine/un-racconto-grafico-sul-collettivo-di-design-italiano" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://triennale.org/magazine/un-racconto-grafico-sul-collettivo-di-design-italiano</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">25</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Milano da bere</p>
+              <p class="mt-0.5 text-sm text-black/60">Slogan del 1985 e Milano degli anni Ottanta.</p>
+              <a href="https://it.wikipedia.org/wiki/Milano_da_bere" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Milano_da_bere</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">26</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Walkman</p>
+              <p class="mt-0.5 text-sm text-black/60">Il primo Walkman Sony è in vendita dal 1º luglio 1979.</p>
+              <a href="https://it.wikipedia.org/wiki/Walkman" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Walkman</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">27</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Vaccari news – Live Aid</p>
+              <p class="mt-0.5 text-sm text-black/60">Concerto del 13 luglio 1985 a Londra e Philadelphia.</p>
+              <a href="https://www.vaccarinews.it/news/___Live_aid_____Era_il_13_luglio_1985/38545" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.vaccarinews.it/news/___Live_aid_____Era_il_13_luglio_1985/38545</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">28</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Cronologia della guerra fredda</p>
+              <p class="mt-0.5 text-sm text-black/60">Rivoluzione iraniana, Thatcher (1979) e Reagan (1981).</p>
+              <a href="https://it.wikipedia.org/wiki/Cronologia_della_guerra_fredda" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Cronologia_della_guerra_fredda</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">29</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Macintosh</p>
+              <p class="mt-0.5 text-sm text-black/60">Lancio del Macintosh il 24 gennaio 1984.</p>
+              <a href="https://it.wikipedia.org/wiki/Macintosh" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Macintosh</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">30</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Treccani – Le parole del centenario: Austerity</p>
+              <p class="mt-0.5 text-sm text-black/60">Parola scelta per il 1974.</p>
+              <a href="https://www.treccani.it/parolevalgono/le-parole-del-centenario-treccani/contestazione.html/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.treccani.it/parolevalgono/le-parole-del-centenario-treccani/contestazione.html/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">31</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">ASAC – La Biennale di Venezia: Architettura 1980</p>
+              <p class="mt-0.5 text-sm text-black/60">Prima Mostra Internazionale di Architettura «La presenza del passato», 27 luglio – 19 ottobre 1980, direttore Paolo Portoghesi; include il Teatro del Mondo di Aldo Rossi.</p>
+              <a href="https://asac.labiennale.org/attivita/architettura/annali?anno=1980" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://asac.labiennale.org/attivita/architettura/annali?anno=1980</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">32</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Rai Cultura – La strage di Bologna</p>
+              <p class="mt-0.5 text-sm text-black/60">Bomba alla stazione, 2 agosto 1980, 85 morti e oltre 200 feriti.</p>
+              <a href="https://www.raicultura.it/webdoc/strage-bologna/index.html" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.raicultura.it/webdoc/strage-bologna/index.html</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">33</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Nuova Rivista Storica – L'ENI e le crisi petrolifere (1973–1979)</p>
+              <p class="mt-0.5 text-sm text-black/60">Primo shock del 1973 (OPEC) e secondo dopo la rivoluzione iraniana; misure di austerity.</p>
+              <a href="https://www.nuovarivistastorica.it/la-fine-dell%E2%80%99eta-dell%E2%80%99oro-l%E2%80%99eni-e-le-crisi-petrolifere-1973-1979/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.nuovarivistastorica.it/la-fine-dell%E2%80%99eta-dell%E2%80%99oro-l%E2%80%99eni-e-le-crisi-petrolifere-1973-1979/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">34</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Se una notte d'inverno un viaggiatore</p>
+              <p class="mt-0.5 text-sm text-black/60">Romanzo di Italo Calvino, prima edizione Einaudi, 1979.</p>
+              <a href="https://it.wikipedia.org/wiki/Se_una_notte_d%27inverno_un_viaggiatore" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Se_una_notte_d%27inverno_un_viaggiatore</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">35</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Ferrari.com – Nasce la Dino 308 GT4 (1973)</p>
+              <p class="mt-0.5 text-sm text-black/60">Primo V8 di serie Ferrari, primo 2+2 a motore centrale, stile di Bertone al posto di Pininfarina.</p>
+              <a href="https://www.ferrari.com/it-IT/history/momenti/1973/nasce-la-dino-308-gt4" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrari.com/it-IT/history/momenti/1973/nasce-la-dino-308-gt4</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">36</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Motor Web Museum – La storia di Ferrari</p>
+              <p class="mt-0.5 text-sm text-black/60">1939 Auto Avio Costruzioni; 1969 Fiat acquisisce il 50% delle azioni.</p>
+              <a href="https://www.motorwebmuseum.it/la-storia/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.motorwebmuseum.it/la-storia/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">37</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Wikipedia – Lancia Stratos</p>
+              <p class="mt-0.5 text-sm text-black/60">Disegnata da Gandini per Bertone, con motore e cambio V6 Ferrari Dino (1973–75).</p>
+              <a href="https://it.wikipedia.org/wiki/Lancia_Stratos" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://it.wikipedia.org/wiki/Lancia_Stratos</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">38</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Stellantis Heritage – Lancia Stratos HF</p>
+              <p class="mt-0.5 text-sm text-black/60">Scelta del V6 della Dino 246 e design Bertone.</p>
+              <a href="https://www.stellantisheritage.com/it-it/heritage/storie/lancia-stratos" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.stellantisheritage.com/it-it/heritage/storie/lancia-stratos</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">39</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Ferrari.com – Ferrari 308 GTB (1975)</p>
+              <p class="mt-0.5 text-sm text-black/60">Debutto ai Saloni di Parigi e Londra del 1975, disegno Pininfarina, costruzione a Scaglietti, V8 con carter secco.</p>
+              <a href="https://www.ferrari.com/it-IT/auto/308-gtb" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrari.com/it-IT/auto/308-gtb</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">40</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Ferrari.com – La Ferrari 308 GTB compie 50 anni</p>
+              <p class="mt-0.5 text-sm text-black/60">Prima Ferrari V8 a motore centrale di tipo berlinetta; V8 3.0 trasversale da 255 CV per l'Europa.</p>
+              <a href="https://www.ferrari.com/it-IT/magazine/articles/50-anni-Ferrari-308-GTB" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ferrari.com/it-IT/magazine/articles/50-anni-Ferrari-308-GTB</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">41</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">Ruoteclassiche – Ferrari 308: da Maranello a Hollywood</p>
+              <p class="mt-0.5 text-sm text-black/60">Stile di Fioravanti al Centro Stile Pininfarina; quattro Weber 40 DCNF.</p>
+              <a href="https://ruoteclassiche.quattroruote.it/ferrari-308-da-maranello-a-hollywood/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://ruoteclassiche.quattroruote.it/ferrari-308-da-maranello-a-hollywood/</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
+            </div>
+          </li>
+          <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
+            <span class="font-display text-2xl font-bold text-rosso">42</span>
+            <div class="min-w-0">
+              <p class="font-semibold leading-snug">UltimateSpecs – Ferrari 308 GTB Vetroresina</p>
+              <p class="mt-0.5 text-sm text-black/60">Scheda tecnica: 255 CV, 252 km/h (1975–77).</p>
+              <a href="https://www.ultimatespecs.com/it/auto-caratteristiche-tecniche/Ferrari/18472/Ferrari-308-GTB-Vetroresina-Fiberglass-body.html" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.ultimatespecs.com/it/auto-caratteristiche-tecniche/Ferrari/18472/Ferrari-308-GTB-Vetroresina-Fiberglass-body.html</a>
+              <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
         </ol>
@@ -1043,7 +1333,7 @@
       </section>
     </main>
 
-    <footer class="bg-inchiostro py-8 text-center text-xs text-white/50">
+    <footer class="bg-inchiostro py-8 text-center text-xs text-white/65">
       <p>Disegno e storia dell'arte – Prof. E. Papa · a.s. 2026/2027 · Sculture mobili</p>
     </footer>
 
