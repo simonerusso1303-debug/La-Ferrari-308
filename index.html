@@ -89,12 +89,19 @@
         .reveal {
           animation: none;
         }
+        figure,
+        li,
+        .rounded-2xl,
+        .rounded-3xl {
+          break-inside: avoid;
+          page-break-inside: avoid;
+        }
       }
     </style>
   </head>
   <body>
     <!-- Navbar -->
-    <nav class="sticky top-0 z-40 border-b border-black/10 bg-carta/90 backdrop-blur">
+    <nav aria-label="Navigazione principale" class="sticky top-0 z-40 border-b border-black/10 bg-carta/90 backdrop-blur">
       <div class="mx-auto flex max-w-6xl items-center gap-4 px-4 py-3">
         <a href="#copertina" class="shrink-0 font-display text-lg font-extrabold tracking-tight">
           <span class="text-rosso">308</span> GTB/GTS
@@ -208,7 +215,7 @@
                 src="https://images.pexels.com/photos/11844064/pexels-photo-11844064.jpeg?auto=compress&cs=tinysrgb&w=1400"
                 alt="Ferrari 308 rossa parcheggiata"
                 referrerpolicy="no-referrer"
-                class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl"
+                decoding="async" fetchpriority="high" class="relative aspect-[4/5] w-full rounded-2xl object-cover shadow-2xl"
               />
             </div>
             <p class="mt-5 text-right text-xs italic text-white/60">Foto: Lander Degrve / Pexels</p>
@@ -260,6 +267,7 @@
                 src="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Ferrari_308_GTB_IMG_3510.jpg/960px-Ferrari_308_GTB_IMG_3510.jpg"
                 alt="Ferrari 308 GTB vista di tre quarti"
                 loading="lazy"
+                decoding="async"
                 referrerpolicy="no-referrer"
                 class="aspect-[16/9] h-full w-full object-cover"
               />
@@ -328,7 +336,7 @@
             <h4 class="font-display mt-1 text-xl font-semibold">208 GTB / GTS</h4>
             <span class="mt-2 inline-block rounded-full bg-modena/30 px-2.5 py-0.5 text-xs font-semibold">Solo per l'Italia</span>
             <p class="mt-3 text-[15px] leading-relaxed text-black/70">
-              Versione con motore V8 di 2 litri, pensata per il mercato italiano, dove le auto sopra i 2000 cc erano tassate con un'IVA molto più alta. Circa 300 esemplari aspirati da 155 CV (160 GTS e 140 GTB, 1980–81). Dal 1981 segue la 208 Turbo da 220 CV, la prima Ferrari stradale con turbocompressore, prodotta fino al 1985.
+              Versione con motore V8 di 2 litri, pensata per il mercato italiano, dove le vetture oltre i 2000 cc erano penalizzate da un'aliquota IVA maggiorata (al 38% negli anni Ottanta). Circa 300 esemplari aspirati da 155 CV (160 GTS e 140 GTB, 1980–81); dal 1982 segue la 208 Turbo da 220 CV, prima Ferrari stradale sovralimentata, prodotta fino al 1985.
             </p>
           </div>
           <div class="relative overflow-hidden rounded-2xl border border-black/10 bg-white p-6 shadow-sm">
@@ -347,6 +355,7 @@
                   src="https://images.pexels.com/photos/19467545/pexels-photo-19467545.jpeg?auto=compress&cs=tinysrgb&w=1200"
                   alt="Dettaglio anteriore Ferrari 308"
                   loading="lazy"
+                  decoding="async"
                   referrerpolicy="no-referrer"
                   class="aspect-[3/4] h-full w-full object-cover"
                 />
@@ -359,6 +368,7 @@
                   src="https://images.pexels.com/photos/29198201/pexels-photo-29198201.jpeg?auto=compress&cs=tinysrgb&w=1200"
                   alt="Dettaglio posteriore Ferrari 308"
                   loading="lazy"
+                  decoding="async"
                   referrerpolicy="no-referrer"
                   class="aspect-[3/4] h-full w-full object-cover"
                 />
@@ -517,6 +527,7 @@
                 src="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/1973_Ferrari_Daytona_365_GTB4_Blue_LC22.jpg/960px-1973_Ferrari_Daytona_365_GTB4_Blue_LC22.jpg"
                 alt="Ferrari 365 GTB/4 Daytona blu"
                 loading="lazy"
+                decoding="async"
                 referrerpolicy="no-referrer"
                 class="h-full min-h-64 w-full object-cover"
               />
@@ -583,6 +594,7 @@
                 src="https://images.pexels.com/photos/39741825/pexels-photo-39741825.jpeg?auto=compress&cs=tinysrgb&w=1200"
                 alt="Ferrari 308 in un viale alberato"
                 loading="lazy"
+                decoding="async"
                 referrerpolicy="no-referrer"
                 class="aspect-[4/5] h-full w-full object-cover"
               />
@@ -656,6 +668,7 @@
                 src="https://upload.wikimedia.org/wikipedia/commons/7/75/Enzo_Ferrari_Monza_1967.jpg"
                 alt="Enzo Ferrari a Monza nel 1967"
                 loading="lazy"
+                decoding="async"
                 referrerpolicy="no-referrer"
                 class="mx-auto h-96 w-full max-w-sm rounded-2xl object-cover object-top shadow-xl"
               />
@@ -1210,9 +1223,9 @@
           <li class="flex gap-4 rounded-2xl border border-black/10 bg-white p-5">
             <span class="font-display text-2xl font-bold text-rosso">30</span>
             <div class="min-w-0">
-              <p class="font-semibold leading-snug">Treccani – Le parole del centenario: Austerity</p>
-              <p class="mt-0.5 text-sm text-black/60">Parola scelta per il 1974.</p>
-              <a href="https://www.treccani.it/parolevalgono/le-parole-del-centenario-treccani/contestazione.html/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.treccani.it/parolevalgono/le-parole-del-centenario-treccani/contestazione.html/</a>
+              <p class="font-semibold leading-snug">Treccani – 100 anni di sapere: Le parole del centenario (Austerity)</p>
+              <p class="mt-0.5 text-sm text-black/60">Iniziativa del Centenario dedicata alle parole chiave della storia italiana (1974: Austerity).</p>
+              <a href="https://www.treccani.it/istituto/centenario-treccani/" target="_blank" rel="noreferrer" class="mt-1 block break-all text-xs text-rosso underline-offset-2 hover:underline">https://www.treccani.it/istituto/centenario-treccani/</a>
               <p class="mt-1.5 text-xs text-black/60">Ultima consultazione: 18/12/2026</p>
             </div>
           </li>
@@ -1335,6 +1348,7 @@
 
     <footer class="bg-inchiostro py-8 text-center text-xs text-white/65">
       <p>Disegno e storia dell'arte – Prof. E. Papa · a.s. 2026/2027 · Sculture mobili</p>
+      <a href="#copertina" class="no-print mt-3 inline-block rounded-full border border-white/20 px-3.5 py-1 text-[11px] text-white/80 transition hover:border-modena hover:text-modena">Torna su ↑</a>
     </footer>
 
     <script>
@@ -1343,23 +1357,36 @@
         const navLinks = document.querySelectorAll('.nav-link');
         const sections = document.querySelectorAll('main section[id]');
 
+        function setActiveSection(id) {
+          navLinks.forEach((link) => {
+            const isActive = Boolean(id) && link.dataset.section === id;
+            link.classList.toggle('bg-rosso', isActive);
+            link.classList.toggle('text-white', isActive);
+            link.classList.toggle('text-black/70', !isActive);
+            link.classList.toggle('hover:bg-black/5', !isActive);
+          });
+        }
+
         const observer = new IntersectionObserver(
           (entries) => {
+            if (window.scrollY < 240) {
+              setActiveSection(null);
+              return;
+            }
             entries.forEach((entry) => {
               if (entry.isIntersecting) {
-                const id = entry.target.id;
-                navLinks.forEach((link) => {
-                  const isActive = link.dataset.section === id;
-                  link.classList.toggle('bg-rosso', isActive);
-                  link.classList.toggle('text-white', isActive);
-                  link.classList.toggle('text-black/70', !isActive);
-                  link.classList.toggle('hover:bg-black/5', !isActive);
-                });
+                setActiveSection(entry.target.id);
               }
             });
           },
           { rootMargin: '-45% 0px -50% 0px' }
         );
+
+        window.addEventListener('scroll', () => {
+          if (window.scrollY < 240) {
+            setActiveSection(null);
+          }
+        }, { passive: true });
 
         sections.forEach((section) => observer.observe(section));
       })();
